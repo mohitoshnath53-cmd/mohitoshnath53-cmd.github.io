@@ -1,13 +1,23 @@
 {
   "profile": {
-    "name": "Mohitosh Nath",
+    "name": "Er. Mohitosh Nath",
     "eyebrow": "Electrical Engineering · Research · Innovation",
-    "headline": "Electrical Engineering student and interdisciplinary researcher exploring intelligent systems at the intersection of AI, IoT, smart grids, digital twins and edge intelligence.",
-    "institution": "Ghani Khan Choudhury Institute of Engineering and Technology (GKCIET)",
+    "headline": "I am an Electrical Engineering researcher with a strong interest in developing intelligent, data-driven solutions to real-world engineering challenges. My work explores the convergence of Artificial Intelligence, Machine Learning, Internet of Things (IoT), Smart Grid technologies, Digital Twins, 5G-enabled Edge AI, and intelligent control systems.\n\nThrough interdisciplinary research and hands-on engineering projects, I aim to bridge the gap between theoretical innovation and practical implementation. I am particularly interested in exploring emerging technologies, solving complex engineering problems, and contributing to impactful research.\n\nI welcome opportunities to collaborate with academicians, researchers, industry professionals, and innovators on joint research, technical projects, and interdisciplinary initiatives. **Let's connect, exchange ideas, and turn innovative concepts into meaningful solutions.**",
     "degree": "B.Tech · Electrical Engineering",
+    "institution": "Ghani Khan Choudhury Institute of Engineering and Technology (GKCIET)",
     "about": "My work explores data-driven methods and connected technologies for engineering challenges—from smart-grid monitoring and fault detection to health surveillance, image processing, hydrodynamic state estimation and autonomous control.",
-    "photo": "https://avatars.githubusercontent.com/u/233618952?v=4",
     "email": "mohitosh23ee251@gkciet.ac.in",
+    "photo": "https://avatars.githubusercontent.com/u/233618952?v=4",
+    "interests": [
+      "Artificial Intelligence",
+      "Smart Grids",
+      "Modern Power Systems",
+      "Power Electronics",
+      "Electric Hybrid Vehicles",
+      "Digital Twins",
+      "IoT & Edge AI",
+      "Intelligent Control"
+    ],
     "skills": [
       "MATLAB / Simulink",
       "Python",
@@ -15,82 +25,75 @@
       "IoT Systems",
       "AI / Machine Learning",
       "PLC & C"
-    ],
-    "interests": [
-      "Artificial Intelligence",
-      "Smart Grids",
-      "Digital Twins",
-      "IoT & Edge AI",
-      "Intelligent Control"
     ]
   },
   "papers": [
     {
       "title": "Design and Implementation of Cloud Server Enabled Smart Parking System",
       "venue": "PEIS 2026",
-      "status": "Accepted · Presented",
-      "id": "01 · Smart Infrastructure"
+      "id": "01 · Smart Infrastructure",
+      "status": "Accepted · Presented"
     },
     {
       "title": "K-Nearest Neighbors Algorithm-based Fitness and Diet Recommendation System",
       "venue": "PEIS 2026",
-      "status": "Accepted · Presented",
-      "id": "02 · AI Applications"
+      "id": "02 · AI Applications",
+      "status": "Accepted · Presented"
     },
     {
       "title": "A Learning Guided Adaptive Fuzzy Filtering Framework for Impulse Noise Removal Using Quantum Feature Encoding and Bi-LSTM",
       "venue": "CVIP 2026",
-      "status": "Accepted",
-      "id": "03 · Image Processing"
+      "id": "03 · Image Processing",
+      "status": "Accepted"
     },
     {
       "title": "Intelligent IoT-Based Health Surveillance System Using Bi-LSTM and Cloud Analytics: A Platform of Real Time Diagnosis",
       "venue": "Journal of Supercomputing",
-      "status": "Under peer review",
-      "id": "04 · Digital Health"
+      "id": "04 · Digital Health",
+      "status": "Under peer review"
     },
     {
       "title": "AI-Driven Digital Twin-Based Smart Grid Node with Hybrid ANN-GA Optimization for Real-Time Fault Detection",
       "venue": "ICEPE 2026 · Paper ID 173",
-      "status": "Accepted · Presented",
-      "id": "05 · Smart Grid"
+      "id": "05 · Smart Grid",
+      "status": "Accepted · Presented"
     },
     {
       "title": "5G Enabled Edge AI Framework for Multi Modal Hydrodynamic State Estimation and Autonomous Hydraulic Control",
-      "venue": "Research submission",
-      "status": "Under peer review",
-      "id": "06 · Edge AI & Control"
+      "venue": "Journal: Water Research",
+      "id": "06 · Edge AI & Control",
+      "status": "Under peer review"
     }
   ],
   "projects": [
     {
-      "category": "IoT · Smart infrastructure",
       "title": "Smart Parking System",
+      "category": "IoT · Smart infrastructure",
       "description": "Cloud-connected parking prototype using NodeMCU, IR sensors, servo actuation and live monitoring."
     },
     {
-      "category": "Embedded systems",
       "title": "Traffic Light Controller",
+      "category": "Embedded systems",
       "description": "Traffic-light controller designed using finite-state-machine methodology during VLSI internship."
     },
     {
-      "category": "Power engineering",
       "title": "Thermal Power Plant Training",
+      "category": "Power engineering",
       "description": "Training at DVC covering power-plant protection, generators and electrical transmission mechanisms."
     },
     {
-      "category": "MATLAB · Simulation",
       "title": "RLC Circuit Analysis",
+      "category": "MATLAB · Simulation",
       "description": "Industrial training focused on RLC circuit analysis and design using MATLAB Simulink."
     },
     {
-      "category": "AI · Health technology",
       "title": "IoT Health Monitoring",
+      "category": "AI · Health technology",
       "description": "Research prototype combining sensor data, cloud analytics and Bi-LSTM-based analysis."
     },
     {
-      "category": "AI · Power systems",
       "title": "Digital Twin for Smart Grids",
+      "category": "AI · Power systems",
       "description": "Research into virtual grid modelling and AI-assisted fault detection."
     }
   ],
