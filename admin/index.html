@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Portfolio Admin | Mohitosh Nath</title>
+<style>
+:root{--bg:#f3f6fb;--card:#fff;--ink:#17243b;--muted:#64748b;--line:#dfe6f0;--blue:#315ee8;--navy:#101d36;--green:#e6f7ef;--greenink:#14724b;--red:#fff0ef;--redink:#b42318;--shadow:0 10px 30px #17243b10}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:1050px;margin:auto;padding:28px 18px 70px}header{background:var(--navy);color:white;padding:18px 0}header .wrap{padding-top:0;padding-bottom:0;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;font-size:18px}.brand span{color:#9db8ff}.sub{color:#becbe0;font-size:12px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0;box-shadow:var(--shadow)}h1{font-size:28px;letter-spacing:-.04em;margin:4px 0 6px}h2{font-size:18px;margin:0 0 14px}p{color:var(--muted)}.muted{font-size:12px;color:var(--muted)}label{display:block;font-size:12px;font-weight:750;margin:12px 0 5px}input,textarea,select{width:100%;padding:11px 12px;border:1px solid #cad4e2;border-radius:9px;font:inherit;color:var(--ink);background:#fff}textarea{min-height:86px;resize:vertical}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btn{border:0;background:var(--blue);color:#fff;font-weight:750;padding:11px 16px;border-radius:9px;cursor:pointer}.btn.secondary{background:#eaf0ff;color:#2447b7}.btn.danger{background:var(--red);color:var(--redink)}.btn:disabled{opacity:.55;cursor:not-allowed}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.item{border:1px solid var(--line);border-radius:12px;padding:15px;margin:12px 0;background:#fbfcfe}.itemhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:5px}.notice{border-radius:10px;padding:12px 14px;font-size:13px;background:#eef3ff;color:#28448a;margin:12px 0}.success{background:var(--green);color:var(--greenink)}.error{background:var(--red);color:var(--redink)}.hidden{display:none!important}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.token{font-family:ui-monospace,monospace}.footer{font-size:11px;text-align:center;color:#77849a;margin-top:26px}a{color:#315ee8}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.card{padding:16px}h1{font-size:24px}}
+</style></head><body>
+<header><div class="wrap"><div class="brand">MN<span>.</span> <span style="color:#fff;font-size:13px;font-weight:600">Portfolio Admin</span></div><a href="/" style="color:white;font-size:12px">View public website ↗</a></div></header>
+<main class="wrap">
+<div class="topline"><div><h1>Manage your portfolio</h1><p class="muted">Edit the content visitors see on your research website.</p></div><button id="logout" class="btn danger hidden">Sign out</button></div>
+<section id="login" class="card">
+<h2>Sign in with a repository-only GitHub token</h2>
+<p class="muted">Create a fine-grained token for this repository only. The token stays in this browser tab's session storage and is sent only to api.github.com. Never paste it into a chat or share it with anyone.</p>
+<div class="notice">Token permissions required: <b>Contents — Read and write</b> for <b>mohitoshnath53-cmd.github.io</b>. Metadata read-only is included by GitHub.</div>
+<p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a fine-grained personal access token on GitHub ↗</a></p>
+<label for="token">Paste your token</label><input id="token" class="token" type="password" autocomplete="off" placeholder="github_pat_…" spellcheck="false">
+<div class="row" style="margin-top:14px"><button id="loginBtn" class="btn">Connect to GitHub</button><span class="muted">Only the owner account is accepted.</span></div>
+<div id="loginMsg" class="notice hidden" role="status"></div>
+</section>
+<section id="editor" class="hidden">
+<div class="notice success">Connected to GitHub. Changes are saved directly to your website repository.</div>
+<div class="card"><div class="topline"><h2>Profile & introduction</h2><span class="muted">Publicly visible</span></div>
+<div class="grid"><div><label>Name</label><input id="name"></div><div><label>Short descriptor / eyebrow</label><input id="eyebrow"></div></div>
+<label>Professional introduction</label><textarea id="headline"></textarea>
+<div class="grid"><div><label>Degree</label><input id="degree"></div><div><label>Institution</label><input id="institution"></div></div>
+<label>About / research summary</label><textarea id="about"></textarea>
+<div class="grid"><div><label>Public contact email</label><input id="email" type="email"></div><div><label>Profile image URL</label><input id="photo"></div></div>
+<label>Research interest tags (one per line)</label><textarea id="interests"></textarea>
+<label>Technical skills (one per line)</label><textarea id="skills"></textarea>
+</div>
+<div class="card"><div class="topline"><h2>Research papers</h2><button class="btn secondary" id="addPaper">+ Add paper</button></div><p class="muted">Update titles, venue, paper ID and status. The homepage counters update automatically.</p><div id="papers"></div></div>
+<div class="card"><div class="topline"><h2>Projects</h2><button class="btn secondary" id="addProject">+ Add project</button></div><div id="projects"></div></div>
+<div class="card"><div class="topline"><h2>Experience & education</h2><button class="btn secondary" id="addExperience">+ Add entry</button></div><div id="experience"></div></div>
+<div class="row"><button class="btn" id="save">Save changes to website</button><button class="btn secondary" id="reload">Discard edits / reload saved content</button><span id="saveMsg" class="muted"></span></div>
+</section>
+<div class="footer">Admin area · Your public portfolio is separate from this editor.</div>
+</main>
+<script>
+const OWNER="mohitoshnath53-cmd", REPO="mohitoshnath53-cmd.github.io", FILE="data/content.json", API="https://api.github.com";
+const KEY="mn_portfolio_admin_token";let token=sessionStorage.getItem(KEY)||"", data=null, fileSha=null;
+const $=id=>document.getElementById(id);
+function msg(el,text,kind="notice"){el.textContent=text;el.className="notice "+kind;}
+function headers(){return {"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28","Content-Type":"application/json"}}
+async function api(path,options={}){const r=await fetch(API+path,{...options,headers:{...headers(),...(options.headers||{})}});let j={};try{j=await r.json()}catch{}if(!r.ok)throw Error(j.message||("GitHub API error "+r.status));return j}
+function toB64(s){const bytes=new TextEncoder().encode(s);let bin="";bytes.forEach(b=>bin+=String.fromCharCode(b));return btoa(bin)}
+function fromB64(s){const bin=atob(s.replace(/\n/g,""));const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));return new TextDecoder().decode(bytes)}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+async function connect(t){
+ token=t.trim();const user=await api("/user");if(user.login.toLowerCase()!==OWNER.toLowerCase())throw Error("Signed in as "+user.login+". Please use the repository owner account: "+OWNER+".");
+ const f=await api("/repos/"+OWNER+"/"+REPO+"/contents/"+FILE);fileSha=f.sha;
+ data=JSON.parse(fromB64(f.content));sessionStorage.setItem(KEY,token);$("login").classList.add("hidden");$("editor").classList.remove("hidden");$("logout").classList.remove("hidden");fillForm();
+}
+function lines(v){return (v||[]).join("\n")}
+function values(id){return $(id).value.split("\n").map(x=>x.trim()).filter(Boolean)}
+function fillForm(){
+ const p=data.profile||{};["name","eyebrow","headline","degree","institution","about","email","photo"].forEach(k=>$(k).value=p[k]||"");
+ $("interests").value=lines(p.interests);$("skills").value=lines(p.skills);
+ renderPapers();renderProjects();renderExperience();
+}
+function cardHtml(kind,x,i){
+ const title=kind==="papers"?x.title:kind==="projects"?x.title:x.role;
+ const subtitle=kind==="papers"?x.venue:kind==="projects"?x.category:x.organization;
+ let fields="";
+ if(kind==="papers")fields='<label>Paper title</label><textarea data-k="title">'+esc(x.title)+'</textarea><div class="grid"><div><label>Conference / journal / venue</label><input data-k="venue" value="'+esc(x.venue)+'"></div><div><label>Paper ID / short category</label><input data-k="id" value="'+esc(x.id)+'"></div></div><label>Status</label><select data-k="status">'+["Accepted · Presented","Accepted","Under peer review","Submitted","In preparation"].map(s=>'<option '+(x.status===s?"selected":"")+'>'+s+'</option>').join("")+'</select>';
+ if(kind==="projects")fields='<div class="grid"><div><label>Project title</label><input data-k="title" value="'+esc(x.title)+'"></div><div><label>Category</label><input data-k="category" value="'+esc(x.category)+'"></div></div><label>Description</label><textarea data-k="description">'+esc(x.description)+'</textarea>';
+ if(kind==="experience")fields='<div class="grid"><div><label>Role / qualification</label><input data-k="role" value="'+esc(x.role)+'"></div><div><label>Organisation / institution</label><input data-k="organization" value="'+esc(x.organization)+'"></div></div><label>Details</label><textarea data-k="details">'+esc(x.details)+'</textarea>';
+ return '<div class="item" data-kind="'+kind+'" data-index="'+i+'"><div class="itemhead"><b>'+esc(title||"New entry")+'</b><button class="btn danger remove" type="button">Remove</button></div>'+fields+'</div>';
+}
+function renderPapers(){$("papers").innerHTML=(data.papers||[]).map((x,i)=>cardHtml("papers",x,i)).join("");}
+function renderProjects(){$("projects").innerHTML=(data.projects||[]).map((x,i)=>cardHtml("projects",x,i)).join("");}
+function renderExperience(){$("experience").innerHTML=(data.experience||[]).map((x,i)=>cardHtml("experience",x,i)).join("");}
+function readCards(kind,root){return Array.from($(root).querySelectorAll(".item")).map(el=>{const o={};el.querySelectorAll("[data-k]").forEach(input=>o[input.dataset.k]=input.value.trim());return o;});}
+function collect(){
+ data.profile={name:$("name").value.trim(),eyebrow:$("eyebrow").value.trim(),headline:$("headline").value.trim(),degree:$("degree").value.trim(),institution:$("institution").value.trim(),about:$("about").value.trim(),email:$("email").value.trim(),photo:$("photo").value.trim(),interests:values("interests"),skills:values("skills")};
+ data.papers=readCards("papers","papers");data.projects=readCards("projects","projects");data.experience=readCards("experience","experience");return data;
+}
+async function loadSaved(){const f=await api("/repos/"+OWNER+"/"+REPO+"/contents/"+FILE);fileSha=f.sha;data=JSON.parse(fromB64(f.content));fillForm();}
+$("loginBtn").addEventListener("click",async()=>{const b=$("loginBtn");b.disabled=true;msg($("loginMsg"),"Checking GitHub account and repository access…");try{await connect($("token").value);$("token").value="";}catch(e){msg($("loginMsg"),e.message,"error");}finally{b.disabled=false;}});
+$("logout").addEventListener("click",()=>{sessionStorage.removeItem(KEY);token="";data=null;$("editor").classList.add("hidden");$("logout").classList.add("hidden");$("login").classList.remove("hidden");$("loginMsg").classList.add("hidden");});
+$("addPaper").addEventListener("click",()=>{collect();data.papers.push({title:"",venue:"",status:"In preparation",id:""});renderPapers();});
+$("addProject").addEventListener("click",()=>{collect();data.projects.push({title:"",category:"",description:""});renderProjects();});
+$("addExperience").addEventListener("click",()=>{collect();data.experience.push({role:"",organization:"",details:""});renderExperience();});
+document.addEventListener("click",e=>{if(e.target.classList.contains("remove")){const el=e.target.closest(".item"),kind=el.dataset.kind;collect();const i=Number(el.dataset.index);data[kind].splice(i,1);kind==="papers"?renderPapers():kind==="projects"?renderProjects():renderExperience();}});
+$("reload").addEventListener("click",async()=>{try{await loadSaved();$("saveMsg").textContent="Reloaded the saved version."; }catch(e){$("saveMsg").textContent=e.message;}});
+$("save").addEventListener("click",async()=>{const b=$("save");b.disabled=true;$("saveMsg").textContent="Saving to GitHub…";try{collect();const current=await api("/repos/"+OWNER+"/"+REPO+"/contents/"+FILE);fileSha=current.sha;const payload={message:"Update portfolio content from admin dashboard",content:toB64(JSON.stringify(data,null,2)),sha:fileSha};const res=await api("/repos/"+OWNER+"/"+REPO+"/contents/"+FILE,{method:"PUT",body:JSON.stringify(payload)});fileSha=res.content.sha;$("saveMsg").textContent="Saved successfully. GitHub Pages will rebuild the public website.";msg($("saveMsg"),"Saved successfully. GitHub Pages will rebuild the public website.","success");}catch(e){msg($("saveMsg"),"Save failed: "+e.message,"error");}finally{b.disabled=false;}});
+if(token){$("token").value="";connect(token).catch(e=>{sessionStorage.removeItem(KEY);token="";msg($("loginMsg"),"Previous session expired. Please sign in again. "+e.message,"error");});}
+</script></body></html>

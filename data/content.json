@@ -1,0 +1,119 @@
+{
+  "profile": {
+    "name": "Mohitosh Nath",
+    "eyebrow": "Electrical Engineering · Research · Innovation",
+    "headline": "Electrical Engineering student and interdisciplinary researcher exploring intelligent systems at the intersection of AI, IoT, smart grids, digital twins and edge intelligence.",
+    "institution": "Ghani Khan Choudhury Institute of Engineering and Technology (GKCIET)",
+    "degree": "B.Tech · Electrical Engineering",
+    "about": "My work explores data-driven methods and connected technologies for engineering challenges—from smart-grid monitoring and fault detection to health surveillance, image processing, hydrodynamic state estimation and autonomous control.",
+    "photo": "https://avatars.githubusercontent.com/u/233618952?v=4",
+    "email": "mohitosh23ee251@gkciet.ac.in",
+    "skills": [
+      "MATLAB / Simulink",
+      "Python",
+      "ETAP & PSIM",
+      "IoT Systems",
+      "AI / Machine Learning",
+      "PLC & C"
+    ],
+    "interests": [
+      "Artificial Intelligence",
+      "Smart Grids",
+      "Digital Twins",
+      "IoT & Edge AI",
+      "Intelligent Control"
+    ]
+  },
+  "papers": [
+    {
+      "title": "Design and Implementation of Cloud Server Enabled Smart Parking System",
+      "venue": "PEIS 2026",
+      "status": "Accepted · Presented",
+      "id": "01 · Smart Infrastructure"
+    },
+    {
+      "title": "K-Nearest Neighbors Algorithm-based Fitness and Diet Recommendation System",
+      "venue": "PEIS 2026",
+      "status": "Accepted · Presented",
+      "id": "02 · AI Applications"
+    },
+    {
+      "title": "A Learning Guided Adaptive Fuzzy Filtering Framework for Impulse Noise Removal Using Quantum Feature Encoding and Bi-LSTM",
+      "venue": "CVIP 2026",
+      "status": "Accepted",
+      "id": "03 · Image Processing"
+    },
+    {
+      "title": "Intelligent IoT-Based Health Surveillance System Using Bi-LSTM and Cloud Analytics: A Platform of Real Time Diagnosis",
+      "venue": "Journal of Supercomputing",
+      "status": "Under peer review",
+      "id": "04 · Digital Health"
+    },
+    {
+      "title": "AI-Driven Digital Twin-Based Smart Grid Node with Hybrid ANN-GA Optimization for Real-Time Fault Detection",
+      "venue": "ICEPE 2026 · Paper ID 173",
+      "status": "Accepted · Presented",
+      "id": "05 · Smart Grid"
+    },
+    {
+      "title": "5G Enabled Edge AI Framework for Multi Modal Hydrodynamic State Estimation and Autonomous Hydraulic Control",
+      "venue": "Research submission",
+      "status": "Under peer review",
+      "id": "06 · Edge AI & Control"
+    }
+  ],
+  "projects": [
+    {
+      "category": "IoT · Smart infrastructure",
+      "title": "Smart Parking System",
+      "description": "Cloud-connected parking prototype using NodeMCU, IR sensors, servo actuation and live monitoring."
+    },
+    {
+      "category": "Embedded systems",
+      "title": "Traffic Light Controller",
+      "description": "Traffic-light controller designed using finite-state-machine methodology during VLSI internship."
+    },
+    {
+      "category": "Power engineering",
+      "title": "Thermal Power Plant Training",
+      "description": "Training at DVC covering power-plant protection, generators and electrical transmission mechanisms."
+    },
+    {
+      "category": "MATLAB · Simulation",
+      "title": "RLC Circuit Analysis",
+      "description": "Industrial training focused on RLC circuit analysis and design using MATLAB Simulink."
+    },
+    {
+      "category": "AI · Health technology",
+      "title": "IoT Health Monitoring",
+      "description": "Research prototype combining sensor data, cloud analytics and Bi-LSTM-based analysis."
+    },
+    {
+      "category": "AI · Power systems",
+      "title": "Digital Twin for Smart Grids",
+      "description": "Research into virtual grid modelling and AI-assisted fault detection."
+    }
+  ],
+  "experience": [
+    {
+      "role": "VLSI Intern",
+      "organization": "Pie Infotech Pvt. Ltd.",
+      "details": "Nov–Dec 2025 · Traffic Light Controller using FSM methodology."
+    },
+    {
+      "role": "Thermal Power Plant Trainee",
+      "organization": "DVC",
+      "details": "June 2025 · Power plant protection, generators and transmission."
+    },
+    {
+      "role": "MATLAB Training",
+      "organization": "ASD",
+      "details": "Nov–Dec 2024 · RLC circuit analysis and design in Simulink."
+    },
+    {
+      "role": "B.Tech · Electrical Engineering",
+      "organization": "GKCIET, Malda · MAKAUT",
+      "details": "Undergraduate engineering education and applied research."
+    }
+  ]
+}
